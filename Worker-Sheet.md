@@ -9,3 +9,12 @@
  - **Daily Wages:** [Read-Only] Calculated if Row of Worker Attendance is checked for Is Daily Paid
  - **Total Wages:** [Read-Only] Summation of Hourly Rate x Working Hours from Worker Attendance Child Table
  - **Outstanding Wages:** [Read-Only] Total Wages - Daily Wages
+
+# Worker Sheet Attendance Child Table 
+
+![](https://github.com/revant/images/blob/master/WorkerSheetAttendance.png)
+
+ - **Workstation:** Labour / Workstation [Link]
+ - **Rate:** Copied from Workstation Selected in above link
+ - **Hours:** (TODO: Copy from Worker Sheet's Working Hours)
+ - **Is Daily Paid:** Default Checked, Check if (Daily Paid Worker Hindi: *Rokda*) unchecked (Monthly Paid Worker Hindi: *Hajeri*)
