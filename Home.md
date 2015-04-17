@@ -6,7 +6,7 @@ Frappe App for use in Civil Contracting Business
 First install frappe-bench, erpnext and setup a site [http://frappe.io]
 
 ```
-$ bench get-app civil_contracting https://bitbucket.org/revant_nandgaonkar/civil_contracting
+$ bench get-app civil_contracting https://github.com/revant/civil_contracting
 $ bench frappe --install_app civil_contracting [sitename]
 ```
 
