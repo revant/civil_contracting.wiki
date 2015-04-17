@@ -10,7 +10,7 @@ $ bench get-app civil_contracting https://bitbucket.org/revant_nandgaonkar/civil
 $ bench frappe --install_app civil_contracting [sitename]
 ```
 
-# Business:
+# Business
   1. Measurements: Measurements are taken by multiple parties for multiple purposes. Measurements are taken before quoting, along with bill/sales invoice, Third Party measurements, Customer Measures, before paying sub-contractor etc.
   2. Workers: There are two type of construction workers, 
     1. Daily Wage labour (called *rokda* in Hindi) they charge cash daily and 
