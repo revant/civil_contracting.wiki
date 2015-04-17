@@ -18,3 +18,13 @@
  - **Rate:** Copied from Workstation Selected in above link
  - **Hours:** (TODO: Copy from Worker Sheet's Working Hours)
  - **Is Daily Paid:** Default Checked, Check if (Daily Paid Worker Hindi: *Rokda*) unchecked (Monthly Paid Worker Hindi: *Hajeri*)
+
+# Worker Sheet Settings
+
+![](https://github.com/revant/images/blob/master/WorkerSheetSettings.png)
+
+ - **Default Working Hours:** Enter no. of working hours per day
+ - **Default Payment Account:** Select Account Ledger 
+ - **Default Wages Account:** Select Account Ledger 
+ - **Default Outstanding Wages Account:** Select Account Ledger 
+ - **Default Other Worker Expenses Account:** Select Account Ledger 
