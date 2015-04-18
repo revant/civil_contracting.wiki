@@ -27,5 +27,4 @@ $ bench frappe --install_app civil_contracting [sitename]
     5. Outstanding Wages = Total Wages - Daily Wages
 
 # To Do
-  1. Validate Draft BOM Status before submit. Comment Qty of submitted Measurement Sheet in Linked BOM.
-  2. Pass Journal Entry for Wages, Wage related Expense paid from cash / bank and record outstanding wages.
+  - Validate entries before submit.
