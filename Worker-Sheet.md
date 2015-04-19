@@ -25,7 +25,6 @@
 ![](https://github.com/revant/images/blob/master/WorkerSheetSettings.png)
 
  - **Default Working Hours:** Enter no. of working hours per day
- - **Default Payment Account:** Select Account Ledger 
  - **Default Wages Account:** Select Account Ledger 
  - **Default Outstanding Wages Account:** Select Account Ledger 
  - **Default Other Worker Expenses Account:** Select Account Ledger 
